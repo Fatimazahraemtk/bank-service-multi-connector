@@ -4,5 +4,7 @@ Microservice bancaire exposant 4 API : GraphQL, REST (OpenAPI), SOAP (Apache CXF
 Basé sur [bank-service-graphql](https://github.com/abbouformations/bank-service-graphql).
 
 ## Lancer
+```bash
 mvn clean install
 mvn spring-boot:run
+```
